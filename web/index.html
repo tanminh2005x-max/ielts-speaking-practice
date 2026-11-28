@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#c8102e" />
+  <meta name="description" content="Independent IELTS Speaking practice with timed questions, recordings, language feedback, and specific corrections." />
+  <title>IELTS Speaking Practice | Independent preparation</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="stylesheet" href="/static/styles.css?v=20261127-answer-development-live-2" />
+  <script src="/static/app.js?v=20261127-answer-development-live-2" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="IELTS Speaking Practice home">
+        <span class="brand-wordmark">IELTS<span class="brand-rule"></span></span>
+        <span class="brand-descriptor">Speaking Practice<small>INDEPENDENT PREPARATION</small></span>
+      </a>
+      <div class="nav-group-title">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button type="button" class="nav-item active" data-page="practice" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m13 2-8 11h6l-1 9 9-12h-6l1-8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          Speaking practice <span class="nav-caret">›</span>
+        </button>
+        <button type="button" class="nav-item" data-page="history">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2.9-6.6M3 4v5h5m4-2v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Practice history <span class="nav-caret">›</span>
+        </button>
+        <button type="button" class="nav-item" data-page="insights">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="11" width="4" height="9" rx="1" stroke="currentColor" stroke-width="1.8"/><rect x="10" y="6" width="4" height="14" rx="1" stroke="currentColor" stroke-width="1.8"/><rect x="17" y="3" width="4" height="17" rx="1" stroke="currentColor" stroke-width="1.8"/></svg>
+          My progress <span class="nav-caret">›</span>
+        </button>
+      </nav>
+      <div class="side-spacer"></div>
+      <div class="sidebar-note">
+        <span class="eyebrow">YOUR NEXT ATTEMPT</span>
+        <strong>Practice with purpose.</strong>
+        <p>Answer the question. Review the evidence. Improve one thing.</p>
+        <button id="sidebarStart" type="button">Start a session <span aria-hidden="true">/</span></button>
+      </div>
+      <div class="sidebar-footer"><span class="privacy-dot"></span> Local history · Optional Groq AI <span class="version">v2.5</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <a class="mobile-brand" href="/" aria-label="IELTS Speaking Practice home"><strong>IELTS</strong><span>Speaking Practice</span></a>
+        <div class="breadcrumb"><span>MY WORKSPACE</span><span class="breadcrumb-sep">/</span><span id="breadcrumbCurrent">Speaking practice</span></div>
+        <div class="topbar-right"><span class="status-pill" id="aiStatus"><span class="status-indicator"></span> Loading services…</span><span class="user-avatar" title="Personal practice workspace">P</span></div>
+      </header>
+
+      <section id="practicePage" class="page active" aria-labelledby="pageTitle">
+        <div class="welcome-line"><span class="section-number">01 / SPEAKING</span><span>PREPARATION WORKSPACE</span></div>
+        <h1 id="pageTitle">Your next band starts<br class="desktop-break" /> with <em>better practice.</em></h1>
+        <p class="page-lead">Real structure. Focused questions. Feedback you can act on.</p>
+
+        <div class="hero-grid">
+          <div class="hero-banner">
+            <div class="hero-copy"><span class="hero-eyebrow">QUESTION BANK / Q3 2026 FORECAST</span><h2>Think it through.<br />Say it clearly.</h2><p>Practice questions from the source PDF question bank, organised into all three speaking parts.</p><button id="heroStart" type="button" class="hero-cta">Begin speaking practice <span aria-hidden="true">&rarr;</span></button></div>
+            <div class="exam-sheet" aria-hidden="true"><span class="sheet-kicker">SPEAKING</span><strong>1 / 2 / 3</strong><span class="sheet-rule"></span><span class="sheet-line"></span><span class="sheet-line short"></span><span class="sheet-footer">PREPARE / SPEAK / REFINE</span></div>
+            <span class="hero-footnote">Forecast practice material / Not official exam questions</span>
+          </div>
+          <div class="summary-card"><div class="summary-top"><span class="eyebrow">YOUR PRACTICE SNAPSHOT</span><span class="summary-icon" aria-hidden="true">&nearr;</span></div><div class="summary-stat"><strong id="heroAverage">&mdash;</strong><span>Current practice band estimate*</span></div><div class="summary-rule"></div><div class="summary-bottom"><div><strong id="heroAttempts">0</strong><small>answers practised</small></div><div><strong id="heroMinutes">0 min</strong><small>speaking time</small></div></div><span class="tiny-disclaimer">*Average of 3 language criteria. Idea development is coaching.</span></div>
+        </div>
+
+        <div class="section-heading" id="studioAnchor"><div><div class="eyebrow eyebrow-green">SELECT YOUR TEST PART</div><h2>One part. One clear focus.</h2></div><p>Choose a part or work through a mock session.</p></div>
+        <div class="mode-grid" id="modeGrid" role="group" aria-label="Select practice mode">
+          <button type="button" class="mode-card selected" data-mode="1" aria-pressed="true"><span class="mode-icon">01</span><span class="mode-body"><strong>Part 1</strong><small>Familiar topics / Short answers</small></span><span class="mode-arrow">↗</span></button>
+          <button type="button" class="mode-card" data-mode="2" aria-pressed="false"><span class="mode-icon">02</span><span class="mode-body"><strong>Part 2</strong><small>Cue card / 2-minute response</small></span><span class="mode-arrow">↗</span></button>
+          <button type="button" class="mode-card" data-mode="3" aria-pressed="false"><span class="mode-icon">03</span><span class="mode-body"><strong>Part 3</strong><small>Ideas, reasons &amp; examples</small></span><span class="mode-arrow">↗</span></button>
+          <button type="button" class="mode-card" data-mode="mock" aria-pressed="false"><span class="mode-icon">M</span><span class="mode-body"><strong>Mock test</strong><small>Parts 1 → 2 → 3</small></span><span class="mode-arrow">↗</span></button>
+        </div>
+
+        <div class="practice-topline"><div class="question-label"><span class="live-dot"></span><strong>Exam practice</strong><span id="sessionCounter">Part 1 · Question 1</span></div><div class="question-controls"><label class="topic-label" for="topicSelect">TOPIC</label><select id="topicSelect" aria-label="Choose topic"><option value="">All topics</option></select><button id="shuffleQuestion" type="button" class="icon-btn" aria-label="Shuffle question" title="Shuffle question">↻</button></div></div>
+
+        <div class="studio-grid">
+          <section class="question-card" aria-labelledby="questionTitle"><div class="question-top"><span id="questionPart" class="question-tag">PART 01</span><span class="question-count" id="questionCount">PRACTICE QUESTION</span></div><div class="question-content"><span class="eyebrow">QUESTION CARD</span><h3 id="questionTitle">Loading your next question…</h3><ul id="questionCues" class="cues" hidden></ul></div><p id="questionSource" class="question-source">Source PDF question bank / Q3 2026 forecast practice material</p><div class="question-bottom"><div class="question-tip"><span>i</span><span id="questionTip">Aim for a natural, complete answer with a reason and example.</span></div><button id="speakQuestion" type="button" class="secondary-icon-btn" title="Listen to the question"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12-2c2 2 2 8 0 10m2-13c4 3 4 13 0 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Hear question</button></div></section>
+          <section class="recorder-card" aria-labelledby="recorderTitle"><div class="recorder-header"><span class="eyebrow">YOUR RESPONSE</span><span id="recorderState" class="recorder-badge">READY</span></div><h3 id="recorderTitle">Your speaking time</h3><p id="recorderDescription">Take a moment, then speak naturally.</p><div class="timer-ring"><div class="timer-body"><span id="timerStatus">RESPONSE TIME</span><strong id="clock" aria-live="off">00:45</strong><small id="timerSub">Press start when ready</small></div></div><canvas id="waveform" class="waveform" width="300" height="40" aria-hidden="true"></canvas>
+            <div class="mic-controls">
+              <label class="mic-select-label" for="microphoneSelect">MICROPHONE</label>
+              <div class="mic-select-row">
+                <select id="microphoneSelect" aria-label="Microphone device"><option value="">System default microphone</option></select>
+                <button id="testMicButton" type="button" class="mic-test-button">Test mic</button>
+              </div>
+            </div>
+            <div class="mic-meter" id="micMeter" aria-label="Microphone input level">
+              <div class="mic-meter-top"><span id="micStatus" role="status">Choose your microphone, then test it.</span><span id="micLevelText" aria-hidden="true">0%</span></div>
+              <div class="mic-meter-track"><div id="micLevelFill" class="mic-meter-fill"></div></div>
+            </div>
+            <label class="auto-transcript-option"><input id="autoTranscriptConsent" type="checkbox" /> <span>Show my words automatically when I finish. If cloud speech recognition is enabled, send this recording to Groq for transcription.</span></label><div class="recorder-actions"><button id="recordButton" class="primary-button" type="button"><span class="mic-dot"></span><span id="recordButtonText">Start speaking</span></button><button id="typeButton" class="text-button" type="button">Or type an answer</button></div><div id="recordHint" class="record-hint">Microphone access is requested only when you record.</div></section>
+        </div>
+        <div class="notes-card" id="notesCard" hidden><label for="prepNotes">MY PART 2 NOTES — OPTIONAL PREPARATION</label><p>Start speaking records for 2 minutes immediately. Use this separate timer only if you want preparation time first.</p><button id="prepareButton" type="button" class="outline-button">Prepare for 1 minute (optional)</button><textarea id="prepNotes" rows="3" placeholder="Optional notes before your 2-minute answer…"></textarea></div>
+
+        <section class="review-panel" id="reviewPanel" hidden aria-labelledby="reviewHeading"><div class="panel-heading"><div><span class="eyebrow eyebrow-green">REVIEW & SUBMIT</span><h2 id="reviewHeading">Review your answer</h2><p>Edit the transcript to correct speech recognition mistakes, then request feedback.</p></div><span class="step-chip">TRANSCRIPT REVIEW</span></div><audio id="playback" controls hidden></audio><p id="audioWarning" class="audio-warning" role="alert" hidden></p><label class="field-label" for="transcriptInput">Your transcript <span>(editable)</span></label><textarea id="transcriptInput" rows="5" maxlength="10000" placeholder="Your spoken words appear here after transcription. You can also type or paste your answer."></textarea><div class="review-hint" id="transcriptHint">Your recording is processed in memory and is not stored in your history.</div><div class="consent-row" id="cloudAudioNotice"><div><strong>How your answer is analysed</strong><small>When you choose automatic transcription or click <b>Show what I said</b>, this recording is sent to Groq Whisper so you can review your words first. Clicking <b>Analyze my answer</b> sends the transcript for feedback; if it is still blank, it also transcribes the recording. Your audio is not saved in practice history.</small></div></div><div class="review-actions"><button id="transcribeButton" class="outline-button" type="button" hidden>Show what I said</button><button id="evaluateButton" class="primary-button" type="button">Analyze my answer <span>↗</span></button><button id="discardButton" class="outline-button" type="button">Try recording again</button></div></section>
+
+        <p id="analysisStatus" role="status" aria-live="polite" hidden></p>
+        <section id="resultPanel" class="results-panel" hidden aria-labelledby="resultHeading"><div class="panel-heading"><div><span class="eyebrow eyebrow-green">YOUR FEEDBACK</span><h2 id="resultHeading">Your answer. Your next improvement.</h2><p id="resultSubtitle">Review relevance, language estimates, and specific corrections.</p></div><div class="score-chip" id="scoreChip"><small id="scoreLabel">AI LANGUAGE ESTIMATE*</small><strong id="overallBand">—</strong></div></div><section id="resultTranscriptPanel" class="transcript-panel" hidden aria-labelledby="resultTranscriptHeading"><div class="transcript-panel-heading"><h3 id="resultTranscriptHeading">What you said</h3><span>YOUR ANSWER</span></div><p id="resultTranscript"></p><audio id="resultPlayback" controls hidden aria-label="Listen to your recorded answer"></audio></section><section id="relevancePanel" class="relevance-panel" aria-live="polite" hidden><div class="relevance-panel-top"><strong id="relevanceLabel">QUESTION RELEVANCE</strong><span id="relevanceStatus">—</span></div><p id="relevanceReason"></p><p class="relevance-question" id="relevanceQuestion"></p></section><div class="score-grid" id="criteriaGrid"></div><div class="metric-strip" id="metricStrip"></div><section id="correctionsPanel" class="corrections-panel" hidden aria-labelledby="correctionsHeading"><div class="corrections-heading"><span class="eyebrow">FROM YOUR ANSWER</span><h3 id="correctionsHeading">Specific mistakes &amp; corrections</h3><p>See what to change, how to say it, and why.</p></div><div id="correctionsList" class="corrections-list"></div></section><div class="feedback-columns"><div class="feedback-box"><h3>What worked</h3><ul id="strengthsList"></ul></div><div class="feedback-box"><h3>What to work on</h3><ul id="prioritiesList"></ul></div></div><div class="sample-box" id="sampleBox" hidden><div class="sample-header">A clearer version of your idea <span>NOT FOR MEMORISING</span></div><p id="improvedAnswer"></p></div><div class="drill-box" id="drillBox" hidden><span class="drill-symbol">◎</span><div><strong>Try this next</strong><p id="practiceDrill"></p></div></div><p class="results-disclaimer" id="resultDisclaimer">AI estimates are not official IELTS results.</p><div class="result-actions"><button id="nextQuestion" class="primary-button" type="button">Next question <span>→</span></button><button id="retryFeedback" class="outline-button" type="button" hidden>Retry AI feedback</button><button id="reviewAgain" class="outline-button" type="button">Revisit my answer</button></div></section>
+        <div class="practice-footer">Independent preparation; not affiliated with or endorsed by the IELTS test owners. Language-only estimates, not official IELTS results.</div>
+      </section>
+
+      <section id="historyPage" class="page" hidden aria-labelledby="historyTitle"><div class="welcome-line"><span class="tiny-spark">/</span> YOUR LEARNING JOURNEY</div><h1 id="historyTitle">Your practice <em>record.</em></h1><p class="page-lead">Review your transcripts, feedback, and progress across sessions.</p><div class="panel-heading history-header"><div><h2>Recent responses</h2><p>Audio is never saved; your transcript and feedback stay in local SQLite.</p></div><div class="history-actions"><button id="exportHistory" class="outline-button" type="button">Export JSON</button><button id="clearHistory" class="danger-button" type="button">Clear history</button></div></div><div id="historyList" class="history-list"></div></section>
+
+      <section id="insightsPage" class="page" hidden aria-labelledby="insightsTitle"><div class="welcome-line"><span class="tiny-spark">/</span> THE BIGGER PICTURE</div><h1 id="insightsTitle">Measure your <em>progress.</em></h1><p class="page-lead">Track your practice frequency and language estimates over time.</p><div class="insights-stats"><div class="insight-stat"><small>ANSWERS PRACTICED</small><strong id="insightAttempts">0</strong><span>total attempts</span></div><div class="insight-stat"><small>TIME SPENT SPEAKING</small><strong id="insightMinutes">0<span> min</span></strong><span>recorded practice</span></div><div class="insight-stat"><small>AI LANGUAGE ESTIMATE*</small><strong id="insightBand">—</strong><span>average from 3 language criteria</span></div><div class="insight-stat insight-rejected"><small>OFF-TOPIC ATTEMPTS</small><strong id="insightOffTopic">0</strong><span>not counted in language estimates</span></div></div><div class="insights-charts"><div class="chart-card"><div class="chart-title"><strong>Last 7 days</strong><span>CONSISTENCY</span></div><div id="activityBars" class="activity-bars"></div></div><div class="chart-card"><div class="chart-title"><strong>Your speaking parts</strong><span>FOCUS AREA</span></div><div id="partsBars" class="parts-bars"></div></div></div><div class="trend-card"><div class="chart-title"><strong>AI estimate history</strong><span>LANGUAGE-ONLY ESTIMATES</span></div><div id="bandTrend" class="trend-list"></div></div><p class="results-disclaimer">These estimates are for practice, not official IELTS bands. Answer development offers a next step for your answer.</p></section>
+      <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    </main>
+  </div>
+</body>
+</html>
